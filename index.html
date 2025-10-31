@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>我的 GitHub 個人頁面</title>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <style>
+    body {
+      font-family: "Microsoft JhengHei", sans-serif;
+      text-align: center;
+      background-color: #f4f4f9;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #6c63ff;
+      color: white;
+      padding: 20px;
+      font-size: 1.5em;
+    }
+    section {
+      margin-top: 40px;
+    }
+    button {
+      background-color: #6c63ff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 1em;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background-color: #5348c7;
+    }
+    #message {
+      margin-top: 20px;
+      font-size: 1.2em;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <header>歡迎來到我的 GitHub 個人頁面</header>
+
+  <section>
+    <p>這是我在學習 GitHub、HTML、CSS 和 jQuery 的成果展示。</p>
+    <button id="showMessage">點我查看訊息</button>
+    <div id="message">感謝你來訪，這是 jQuery 動態顯示的內容。</div>
+  </section>
+
+  <script>
+    $("#showMessage").click(function () {
+      $("#message").fadeToggle(600);
+    });
+  </script>
+</body>
+</html>
